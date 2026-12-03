@@ -12,7 +12,7 @@
 #
 class rkhunter::package {
   package { $rkhunter::params::package_common: ensure => installed; }
-  case $::osfamily {
+  case $facts['os']['family'] {
     'Debian', 'Gentoo', 'Archlinux': {
       package { $rkhunter::params::package_unhide: ensure => installed; }
     }

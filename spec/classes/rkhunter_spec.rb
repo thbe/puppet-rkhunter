@@ -51,7 +51,7 @@ describe 'rkhunter', type: :class do
         expect(content).to match('ALLOWDEVFILE=/dev/shm/SDBTech-KSS-SHM-*')
       end
 
-      case facts[:osfamily]
+      case facts.dig(:os, 'family')
       when 'RedHat'
         it { is_expected.to contain_file('/etc/rkhunter.d').with_ensure('directory') }
         it { is_expected.to contain_file('/etc/sysconfig/rkhunter').with_ensure('file') }

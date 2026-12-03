@@ -7,6 +7,7 @@ require 'semantic_puppet'
 require 'puppet/version'
 require 'puppet-syntax/tasks/puppet-syntax'
 require 'puppet-lint/tasks/puppet-lint'
+require 'metadata-json-lint/rake_task'
 
 require 'rubocop/rake_task'
 require 'puppetlabs_spec_helper/rake_tasks'
